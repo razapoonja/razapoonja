@@ -1,71 +1,94 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Raza Ali Poonja, AI Solutions Architect">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Raza Ali Poonja, AI Solutions Architect">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#06101b"/>
+      <stop offset="0" stop-color="#050d17"/>
       <stop offset="0.55" stop-color="#0a1c2b"/>
-      <stop offset="1" stop-color="#0c2a33"/>
+      <stop offset="1" stop-color="#0b2b33"/>
     </linearGradient>
-    <radialGradient id="glow" cx="0.82" cy="0.5" r="0.55">
-      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.22"/>
+    <radialGradient id="glow" cx="0.8" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#14b8a6" stop-opacity="0.25"/>
       <stop offset="1" stop-color="#14b8a6" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2dd4bf"/>
       <stop offset="1" stop-color="#38bdf8"/>
     </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#5eead4" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="340" rx="18"/></clipPath>
     <style>
       .t { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace; }
       .trace { fill: none; stroke: #14b8a6; stroke-width: 2; stroke-opacity: 0.35; }
-      .flow { fill: none; stroke: #5eead4; stroke-width: 2; stroke-dasharray: 14 220; animation: flow 6s linear infinite; }
-      .flow.d2 { animation-delay: -2s; }
-      .flow.d3 { animation-delay: -4s; }
+      .flow { fill: none; stroke: #5eead4; stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 16 260; animation: flow 5s linear infinite; }
+      .flow.d2 { animation-delay: -1.7s; } .flow.d3 { animation-delay: -3.4s; }
       .node { fill: #2dd4bf; animation: pulse 3s ease-in-out infinite; }
-      .node.d2 { animation-delay: -1s; }
-      .node.d3 { animation-delay: -2s; }
+      .node.d2 { animation-delay: -1s; } .node.d3 { animation-delay: -2s; }
       .cursor { animation: blink 1.1s steps(1) infinite; }
-      @keyframes flow { from { stroke-dashoffset: 234; } to { stroke-dashoffset: 0; } }
+      .role { opacity: 0; animation: role 9s ease-in-out infinite; }
+      .role.r2 { animation-delay: 3s; } .role.r3 { animation-delay: 6s; }
+      .live { animation: live 2s ease-in-out infinite; transform-origin: 958px 44px; }
+      .rise { animation: rise 0.9s ease-out both; }
+      .rise.d1 { animation-delay: 0.15s; } .rise.d2 { animation-delay: 0.3s; } .rise.d3 { animation-delay: 0.45s; }
+      @keyframes flow { from { stroke-dashoffset: 276; } to { stroke-dashoffset: 0; } }
       @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
       @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+      @keyframes role { 0% { opacity: 0; transform: translateY(8px); } 5%, 30% { opacity: 1; transform: translateY(0); } 36%, 100% { opacity: 0; transform: translateY(-8px); } }
+      @keyframes live { 0%, 100% { opacity: 1; r: 5; } 50% { opacity: 0.4; r: 8; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
     </style>
   </defs>
 
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#glow)"/>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <rect width="1200" height="340" fill="url(#glow)"/>
 
-  <!-- circuit traces, right side -->
-  <g>
-    <path class="trace" d="M1200 70 H1050 L1010 110 H880"/>
-    <path class="flow"  d="M1200 70 H1050 L1010 110 H880"/>
-    <path class="trace" d="M1200 160 H1080 L1040 200 H930 L900 230"/>
-    <path class="flow d2" d="M1200 160 H1080 L1040 200 H930 L900 230"/>
-    <path class="trace" d="M1200 255 H1110 L1080 285 H960"/>
-    <path class="flow d3" d="M1200 255 H1110 L1080 285 H960"/>
-    <path class="trace" d="M1130 0 V40 L1100 70"/>
-    <circle class="node" cx="880" cy="110" r="5"/>
-    <circle class="node d2" cx="900" cy="230" r="5"/>
-    <circle class="node d3" cx="960" cy="285" r="5"/>
-    <circle class="node d2" cx="1100" cy="70" r="4"/>
+    <!-- circuit traces -->
+    <path class="trace" d="M1200 95 H1060 L1020 135 H880"/>
+    <path class="flow"  d="M1200 95 H1060 L1020 135 H880"/>
+    <path class="trace" d="M1200 185 H1085 L1045 225 H935 L905 255"/>
+    <path class="flow d2" d="M1200 185 H1085 L1045 225 H935 L905 255"/>
+    <path class="trace" d="M1200 280 H1115 L1085 310 H965"/>
+    <path class="flow d3" d="M1200 280 H1115 L1085 310 H965"/>
+    <path class="trace" d="M1140 340 V300"/>
+    <circle class="node" cx="880" cy="135" r="5"/>
+    <circle class="node d2" cx="905" cy="255" r="5"/>
+    <circle class="node d3" cx="965" cy="310" r="5"/>
   </g>
 
-  <!-- prompt line -->
-  <text class="t" x="70" y="78" font-size="20" fill="#5eead4" font-family="Consolas, 'SFMono-Regular', Menlo, monospace">~/razapoonja $ whoami<tspan class="cursor" fill="#5eead4">_</tspan></text>
+  <!-- availability pill -->
+  <g class="t">
+    <rect x="940" y="28" width="224" height="32" rx="16" fill="#052e2b" stroke="#22c55e" stroke-opacity="0.7"/>
+    <circle class="live" cx="958" cy="44" r="5" fill="#22c55e"/>
+    <text x="972" y="49" font-size="14" font-weight="600" fill="#bbf7d0">Open to remote &amp; freelance</text>
+  </g>
 
-  <!-- name and role -->
-  <text class="t" x="68" y="148" font-size="60" font-weight="700" fill="#f1f5f9">Raza Ali Poonja</text>
-  <text class="t" x="70" y="192" font-size="28" font-weight="600" fill="url(#accent)">AI Solutions Architect</text>
-  <text class="t" x="70" y="230" font-size="20" fill="#cbd5e1">Secure AI, backend and cloud systems  ·  10+ years  ·  Karachi, Pakistan</text>
+  <text class="mono rise" x="70" y="80" font-size="20" fill="#5eead4">~/razapoonja $ whoami<tspan class="cursor">_</tspan></text>
+  <text class="t rise d1" x="67" y="150" font-size="62" font-weight="800" fill="#f1f5f9" letter-spacing="-1">Raza Ali Poonja</text>
 
-  <!-- chips -->
-  <g class="t" font-size="15" font-weight="600">
-    <rect x="70" y="252" width="118" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
-    <text x="129" y="273" text-anchor="middle" fill="#99f6e4">Agentic AI</text>
-    <rect x="198" y="252" width="70" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
-    <text x="233" y="273" text-anchor="middle" fill="#99f6e4">RAG</text>
-    <rect x="278" y="252" width="150" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
-    <text x="353" y="273" text-anchor="middle" fill="#99f6e4">On-prem LLMs</text>
-    <rect x="438" y="252" width="128" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
-    <text x="502" y="273" text-anchor="middle" fill="#99f6e4">Kubernetes</text>
-    <rect x="576" y="252" width="118" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
-    <text x="635" y="273" text-anchor="middle" fill="#99f6e4">DevSecOps</text>
+  <!-- rotating roles -->
+  <g class="t" font-size="29" font-weight="650" fill="url(#accent)">
+    <text class="role" x="70" y="197">AI Solutions Architect</text>
+    <text class="role r2" x="70" y="197">Agentic AI, RAG &amp; on-prem LLMs</text>
+    <text class="role r3" x="70" y="197">Backend, Cloud &amp; DevSecOps</text>
+  </g>
+
+  <text class="t rise d2" x="70" y="238" font-size="20" fill="#cbd5e1">I build secure AI and backend systems that run where your data lives.</text>
+
+  <g class="t rise d3" font-size="15" font-weight="600">
+    <rect x="70" y="262" width="118" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="129" y="283" text-anchor="middle" fill="#99f6e4">Agentic AI</text>
+    <rect x="198" y="262" width="70" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="233" y="283" text-anchor="middle" fill="#99f6e4">RAG</text>
+    <rect x="278" y="262" width="150" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="353" y="283" text-anchor="middle" fill="#99f6e4">On-prem LLMs</text>
+    <rect x="438" y="262" width="128" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="502" y="283" text-anchor="middle" fill="#99f6e4">Kubernetes</text>
+    <rect x="576" y="262" width="118" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="635" y="283" text-anchor="middle" fill="#99f6e4">DevSecOps</text>
+    <rect x="704" y="262" width="96" height="32" rx="16" fill="#0f2f3a" stroke="#14b8a6" stroke-opacity="0.6"/>
+    <text x="752" y="283" text-anchor="middle" fill="#99f6e4">Karachi</text>
   </g>
 </svg>
