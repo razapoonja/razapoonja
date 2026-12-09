@@ -42,21 +42,23 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 A typical on-prem document AI pipeline I design: every file is scanned before it's stored, no message is lost between services, and the LLM never leaves the customer's hardware.
 
 ```mermaid
-flowchart LR
-    U([📄 Upload]) --> S[ScanGuard<br/>YARA scan · under 100 ms]
-    S --> O[(Transactional<br/>outbox)]
-    O --> R{{RabbitMQ<br/>workflow engine}}
-    R --> OCR[OCR]
-    R --> E[Embeddings]
-    R -. failures .-> D[Dead-letter queue<br/>+ replay]
-    E --> V[(Qdrant)]
-    OCR --> V
-    A([💬 Question]) --> G[LangGraph agent]
-    G --> V
-    G --> K[(Knowledge graph)]
-    G --> L[Self-hosted LLM<br/>Ollama on GPU]
-    L --> SSE([⚡ Streamed answer · SSE])
-    M[📈 Prometheus + Grafana] -. cost · tokens · latency .-> L
+flowchart TB
+    subgraph IN["📥 Ingest: nothing unsafe gets in, nothing gets lost"]
+        direction LR
+        U([📄 Upload]) --> S[ScanGuard<br/>YARA · under 100 ms] --> O[(Transactional<br/>outbox)] --> R{{RabbitMQ<br/>workflow engine}} --> OCR[OCR] --> E[Embeddings] --> V[(Qdrant)]
+        R -. failures .-> D[Dead-letter queue<br/>+ replay]
+    end
+    subgraph ASK["💬 Ask: answers stay on the customer's hardware"]
+        direction LR
+        Q([❓ Question]) --> G[LangGraph<br/>agent] --> L[Self-hosted LLM<br/>Ollama on GPU] --> A([⚡ Streamed answer<br/>SSE])
+        G --> K[(Knowledge<br/>graph)]
+        M[📈 Prometheus<br/>+ Grafana] -. cost · tokens · latency .-> L
+    end
+    IN == indexed context ==> ASK
+    classDef core fill:#0f2f3a,stroke:#2dd4bf,color:#e2e8f0
+    classDef io fill:#052e2b,stroke:#22c55e,color:#bbf7d0
+    class S,O,R,OCR,E,V,D,G,L,K,M core
+    class U,Q,A io
 ```
 
 ## 🚀 Featured work
