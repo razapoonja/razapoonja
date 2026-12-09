@@ -7,40 +7,65 @@
   <a href="https://www.linkedin.com/in/razapoonja/"><img src="https://img.shields.io/badge/LinkedIn-razapoonja-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://calendly.com/razapoonja/30min"><img src="https://img.shields.io/badge/Book_a_call-30_min-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a 30-minute call"></a>
   <a href="mailto:razapoonja@gmail.com"><img src="https://img.shields.io/badge/Email-razapoonja%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.upwork.com/freelancers/~01b1107cacd6365655"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="https://stackoverflow.com/users/5603861/raza-ali-poonja"><img src="https://img.shields.io/badge/Stack_Overflow-1.1k_rep-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-remote_roles_%26_freelance-22c55e?style=flat-square" alt="Open to remote roles and freelance">
+  <img src="assets/impact.svg" alt="10+ years building software, 12 to 15 person team led, 60+ vulnerabilities reported, 665k reached on Stack Overflow" width="100%">
 </p>
 
-## About me
+## 👋 About me
 
-I'm an AI solutions architect with 10+ years in backend engineering, cloud and security. I build agentic AI and RAG systems that run on-premise, for teams that can't send their data to a cloud API, and the event-driven backends underneath them.
+I'm an AI solutions architect with 10+ years in backend engineering, cloud and security. I build agentic AI and RAG systems that run on-premise, for teams that can't send their data to a cloud API, and the event-driven backends underneath them. I work across the whole system: frontend, backend, DevOps, security and AI integration.
 
-- 🏗️ **Solutions Architect at [Eduarise](https://eduarise.com)**, building AR learning products for children
-- 🤖 **End-to-end solutions architect on FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**, from frontend and backend to DevOps, security and AI
-- 👥 **Led a 12–15 person team at Al Nafi** across frontend, backend, DevOps, networking and SEO
-- 🔐 **Reported 60+ vulnerabilities** in production systems and coordinated SOC 2 Type 2 audits
-- ☸️ **CKAD** and **Prometheus Certified Associate**, running LLMs on Kubernetes in production
-- 🌍 **Open source:** merged work in Laravel and Tesseract OCR, more in progress below
+- 🏗️ **Now:** Solutions Architect at [Eduarise](https://eduarise.com), building AR learning products for children
+- 🤖 **Before:** end-to-end solutions architect on **FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**
+- 👥 **Led a 12–15 person team** at Al Nafi across frontend, backend, DevOps, networking and SEO
+- 🔐 **Security:** reported 60+ vulnerabilities in production systems and coordinated SOC 2 Type 2 audits
+- 🌱 **Contributing to** Laravel and CNCF projects (Prometheus)
+- 💬 **Ask me about** on-prem LLMs, RAG, RabbitMQ pipelines, Kubernetes and SOC 2
+- ⚡ **Fun fact:** won the Karachi Youth Competition in 2016 with an autonomous fire-fighting robot
 
-## Open-source contributions
+## 🌍 Open-source contributions
 
 | Project | Contribution | Status |
 | :-- | :-- | :-: |
 | <img src="https://github.com/laravel.png" width="16" alt=""> **[laravel/go-framework](https://github.com/laravel/go-framework)** | [#528](https://github.com/laravel/go-framework/pull/528) Keep plural acronyms together in `str`, so `APIs` and `TagIDs` no longer become `ap_is` and `tag_i_ds`. Merged by Taylor Otwell. | ![merged](https://img.shields.io/github/pulls/detail/state/laravel/go-framework/528?style=flat-square&label=) |
-| <img src="https://github.com/tesseract-ocr.png" width="16" alt=""> **[tesseract-ocr/tessdata_contrib](https://github.com/tesseract-ocr/tessdata_contrib)** | [#12](https://github.com/tesseract-ocr/tessdata_contrib/pull/12) **urd_naw**, an improved Urdu OCR model trained on 12,748 image-text pairs, built with the Nawadiraat team. | ![merged](https://img.shields.io/github/pulls/detail/state/tesseract-ocr/tessdata_contrib/12?style=flat-square&label=) |
+| <img src="https://github.com/tesseract-ocr.png" width="16" alt=""> **[tesseract-ocr/tessdata_contrib](https://github.com/tesseract-ocr/tessdata_contrib)** | [#12](https://github.com/tesseract-ocr/tessdata_contrib/pull/12) **urd_naw**, an Urdu OCR model trained on 12,748 image-text pairs with about 73% character-level accuracy, beating Tesseract's default Urdu model. | ![merged](https://img.shields.io/github/pulls/detail/state/tesseract-ocr/tessdata_contrib/12?style=flat-square&label=) |
 | <img src="https://github.com/prometheus.png" width="16" alt=""> **[prometheus/procfs](https://github.com/prometheus/procfs)** | [#917](https://github.com/prometheus/procfs/pull/917) Read `/proc/net/protocols` capability columns by header name, fixing shifted values on Linux 6.5+ kernels. | ![status](https://img.shields.io/github/pulls/detail/state/prometheus/procfs/917?style=flat-square&label=) |
 | <img src="https://github.com/4ndersonLin.png" width="16" alt=""> **[awesome-cloud-security](https://github.com/4ndersonLin/awesome-cloud-security)** | [#19](https://github.com/4ndersonLin/awesome-cloud-security/pull/19) Added free and paid courses, bootcamps, trainings and certifications. | ![merged](https://img.shields.io/github/pulls/detail/state/4ndersonLin/awesome-cloud-security/19?style=flat-square&label=) |
 | <img src="https://github.com/chenjj.png" width="16" alt=""> **[CORScanner](https://github.com/chenjj/CORScanner)** | [#4](https://github.com/chenjj/CORScanner/pull/4) Fixed terminal output colors on Windows. | ![merged](https://img.shields.io/github/pulls/detail/state/chenjj/CORScanner/4?style=flat-square&label=) |
 
-## Featured work
+## 🧠 How I build private AI
+
+A typical on-prem document AI pipeline I design: every file is scanned before it's stored, no message is lost between services, and the LLM never leaves the customer's hardware.
+
+```mermaid
+flowchart LR
+    U([📄 Upload]) --> S[ScanGuard<br/>YARA scan · under 100 ms]
+    S --> O[(Transactional<br/>outbox)]
+    O --> R{{RabbitMQ<br/>workflow engine}}
+    R --> OCR[OCR]
+    R --> E[Embeddings]
+    R -. failures .-> D[Dead-letter queue<br/>+ replay]
+    E --> V[(Qdrant)]
+    OCR --> V
+    A([💬 Question]) --> G[LangGraph agent]
+    G --> V
+    G --> K[(Knowledge graph)]
+    G --> L[Self-hosted LLM<br/>Ollama on GPU]
+    L --> SSE([⚡ Streamed answer · SSE])
+    M[📈 Prometheus + Grafana] -. cost · tokens · latency .-> L
+```
+
+## 🚀 Featured work
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🛡️ FinBlade.ai</h3>
-      <p>Privacy-first, on-prem AI document intelligence, shown at Black Hat MEA 2024.</p>
+      <p>ICS Arabia's privacy-first, on-prem AI document intelligence platform, shown at Black Hat MEA 2024. I was the solutions architect end to end, responsible for fast, scalable pipelines.</p>
       <ul>
         <li>Agentic RAG on LangChain, LangGraph, knowledge graphs and Qdrant</li>
         <li>Self-hosted open-weight LLMs on GPUs, Kubernetes in production</li>
@@ -51,18 +76,62 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
     </td>
     <td width="50%" valign="top">
       <h3>🔤 urd_naw Urdu OCR</h3>
-      <p>An Urdu OCR model for Tesseract, now in the official <a href="https://github.com/tesseract-ocr/tessdata_contrib">tessdata_contrib</a> repository.</p>
-      <ul>
-        <li>Trained on 12,748 image-text pairs</li>
-        <li>Contributed on behalf of Nawadiraat</li>
-      </ul>
+      <p>An Urdu OCR model for Tesseract, now in the official <a href="https://github.com/tesseract-ocr/tessdata_contrib">tessdata_contrib</a> repository. Trained on 12,748 image-text pairs, contributed on behalf of Nawadiraat.</p>
       <h3>📖 Aalami Lughaat</h3>
-      <p>A multilingual dictionary for <a href="https://nawadiraat.org">Nawadiraat</a>. I led architecture and DevOps; Geo News covered the launch.</p>
+      <p>A multilingual dictionary for <a href="https://nawadiraat.org">Nawadiraat</a> covering Urdu, Arabic, English, Persian and Pakistani languages. I led architecture and DevOps, and <a href="https://www.youtube.com/watch?v=1sY7GHHfXII">Geo News covered the launch</a>.</p>
+      <h3>🎓 Al Nafi platforms</h3>
+      <p>Website, LMS with video on demand and browser-based Linux labs, live streaming and a data lake on AWS, connected into one system with four payment gateways.</p>
     </td>
   </tr>
 </table>
 
-## Tech stack
+## 🎤 On stage
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/talks/blackhat.jpg" alt="Raza at the FinBlade.ai booth, Black Hat MEA 2024" width="100%"><br>
+      <b>Black Hat MEA 2024</b><br><sub>Exhibitor · Riyadh, Saudi Arabia</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/talks/avanza.jpg" alt="Security training session at Avanza Innovations" width="100%"><br>
+      <b>Security for Developers</b><br><sub>Guest trainer · Avanza Innovations, 2023</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <img src="assets/talks/alnafi.jpg" alt="Raza presenting the Al Nafi technical roadmap" width="100%"><br>
+      <b>Al Nafi Technical Roadmap</b><br><sub>Company-wide conference · Karachi, 2022</sub>
+    </td>
+  </tr>
+</table>
+
+## 💬 What collaborators say
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <i>"One of Raza Ali's greatest strengths is his ability to work effectively remotely. He communicated clearly and consistently throughout the project, meeting deadlines even when we were working under tight deadline pressure."</i><br><br>
+      <b>Bruce Maclean</b> · <sub>LinkedIn</sub>
+    </td>
+    <td width="50%" valign="top">
+      <i>"I cannot speak highly enough of his exceptional programming and security skills. Raza is a true professional who continuously seeks out new challenges."</i><br><br>
+      <b>Touqeer Shah</b> · <sub>LinkedIn</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <i>"He can almost always outclass any mature computer scientist using his technical grasp over latest tech stack."</i><br><br>
+      <b>Mohammad Hani</b> · <sub>LinkedIn</sub>
+    </td>
+    <td width="50%" valign="top">
+      <i>"Raza has done outstanding work. He has a good understanding of web applications and he is awesome with programming logics. Will love to work with him again."</i><br><br>
+      <b>Mani Singh</b> · <sub>Upwork client</sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>More on <a href="https://razapoonja.com/testimonials/">razapoonja.com</a></sub></p>
+
+## 🛠️ Tech stack
 
 **AI and data**
 
@@ -86,21 +155,26 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,prometheus,grafana,nginx,linux&theme=dark" alt="AWS, Docker, Kubernetes, GitHub Actions, Prometheus, Grafana, Nginx, Linux">
 
-## Certifications
+## 🏅 Certifications
 
 ![CKAD](https://img.shields.io/badge/CKAD-Certified_Kubernetes_Application_Developer-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![PCA](https://img.shields.io/badge/PCA-Prometheus_Certified_Associate-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![DevOps on AWS](https://img.shields.io/badge/AWS-DevOps_on_AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
-## Security
+## 🔐 Security
 
 - Coordinated **SOC 2 Type 2** audits: controls, evidence, vendor risk reviews, a business impact analysis and a third-party penetration test
-- Found vulnerabilities through bug bounty programs at **Grammarly**, **Edmodo** and **Readme.io**
-- Invited back to Avanza Innovations as a guest trainer to teach developers the **OWASP Top 10** and recon
+- Reported vulnerabilities through bug bounty programs at **Grammarly**, **Edmodo**, **Boozt**, **JustPark**, **Workana** and **Readme.io**
+- Guest trainer at Avanza Innovations on the **OWASP Top 10**, recon and DevSecOps · [TryHackMe](https://tryhackme.com/p/razapoonja) top 9%
+
+<p align="center">
+  <img src="assets/timeline.svg" alt="Career timeline: 2016 Full Stack Developer, 2017 Lead Developer at OctaDev, 2021 Blockchain Developer at Avanza Innovations, 2022 Principal Architect at Al Nafi, 2023 Senior Development Consultant at TGD Limited, 2024 AI Solutions Architect at ICS Arabia, 2026 Solutions Architect at Eduarise" width="100%">
+</p>
 
 ---
 
 <p align="center">
   <b>Hiring for a remote AI, backend or DevOps role, or need an architect for a project?</b><br>
-  <a href="https://calendly.com/razapoonja/30min">Book 30 minutes</a> or email <a href="mailto:razapoonja@gmail.com">razapoonja@gmail.com</a>
+  <a href="https://calendly.com/razapoonja/30min">Book 30 minutes</a> · <a href="mailto:razapoonja@gmail.com">razapoonja@gmail.com</a> · <a href="https://razapoonja.com">razapoonja.com</a>
 </p>
