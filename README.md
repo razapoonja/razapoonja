@@ -59,6 +59,8 @@ flowchart TB
     classDef io fill:#052e2b,stroke:#22c55e,color:#bbf7d0
     class S,O,R,OCR,E,V,D,G,L,K,M core
     class U,Q,A io
+    style IN fill:#07131f,stroke:#14b8a6,color:#5eead4
+    style ASK fill:#07131f,stroke:#14b8a6,color:#5eead4
 ```
 
 ## 🚀 Featured work
