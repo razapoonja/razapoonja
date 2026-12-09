@@ -18,7 +18,8 @@
 I'm an AI solutions architect with 10+ years in backend engineering, cloud and security. I build agentic AI and RAG systems that run on-premise, for teams that can't send their data to a cloud API, and the event-driven backends underneath them.
 
 - 🏗️ **Solutions Architect at [Eduarise](https://eduarise.com)**, building AR learning products for children
-- 🤖 **Led a 7-person team on FinBlade.ai**, an on-prem document intelligence platform exhibited at **Black Hat MEA 2024**
+- 🤖 **End-to-end solutions architect on FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**, from frontend and backend to DevOps, security and AI
+- 👥 **Led a 12–15 person team at Al Nafi** across frontend, backend, DevOps, networking and SEO
 - 🔐 **Reported 60+ vulnerabilities** in production systems and coordinated SOC 2 Type 2 audits
 - ☸️ **CKAD** and **Prometheus Certified Associate**, running LLMs on Kubernetes in production
 - 🌍 **Open source:** merged work in Laravel and Tesseract OCR, more in progress below
