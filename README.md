@@ -23,7 +23,7 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 - 🤖 **Before:** end-to-end solutions architect on **FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**
 - 👥 **Led a 12–15 person team** at Al Nafi across frontend, backend, DevOps, networking and SEO
 - 🔐 **Security:** reported 60+ vulnerabilities in production systems and coordinated SOC 2 Type 2 audits
-- 🌱 **Contributing to** Laravel and CNCF projects (Prometheus)
+- 🌱 **Open source:** 10 merged PRs across Laravel, Bagisto, Predis, amqplib and Tesseract
 - 💬 **Ask me about** on-prem LLMs, RAG, RabbitMQ pipelines, Kubernetes and SOC 2
 - ⚡ **Fun fact:** won the Karachi Youth Competition in 2016 with an autonomous fire-fighting robot
 
