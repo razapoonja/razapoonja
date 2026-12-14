@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://razapoonja.com"><img src="https://img.shields.io/badge/Portfolio-razapoonja.com-0d9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/razapoonja/"><img src="https://img.shields.io/badge/LinkedIn-razapoonja-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://medium.com/@razapoonja"><img src="https://img.shields.io/badge/Medium-razapoonja-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://calendly.com/razapoonja/30min"><img src="https://img.shields.io/badge/Book_a_call-30_min-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Book a 30-minute call"></a>
   <a href="mailto:razapoonja@gmail.com"><img src="https://img.shields.io/badge/Email-razapoonja%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.upwork.com/freelancers/~01b1107cacd6365655"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
@@ -23,22 +24,23 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 - 🤖 **Before:** end-to-end solutions architect on **FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**
 - 👥 **Led a 12–15 person team** at Al Nafi across frontend, backend, DevOps, networking and SEO
 - 🔐 **Security:** reported 60+ vulnerabilities in production systems and coordinated SOC 2 Type 2 audits
-- 🌱 **Open source:** 10 merged PRs across Laravel, Bagisto, Predis, amqplib and Tesseract
+- 🌱 **Open source:** 12 merged PRs across Laravel, Bagisto, Predis, amqplib and Tesseract
 - 💬 **Ask me about** on-prem LLMs, RAG, RabbitMQ pipelines, Kubernetes and SOC 2
 - ⚡ **Fun fact:** won the Karachi Youth Competition in 2016 with an autonomous fire-fighting robot
 
 ## 🌍 Open-source contributions
 
-**10 merged pull requests across 7 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries.
+**12 merged pull requests across 8 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries.
 
 | Project | Contribution | Status |
 | :-- | :-- | :-: |
 | <img src="https://github.com/laravel.png" width="16" alt=""> **[laravel/go-framework](https://github.com/laravel/go-framework)** | [#528](https://github.com/laravel/go-framework/pull/528) Keep plural acronyms together in `str`, so `APIs` and `TagIDs` no longer become `ap_is` and `tag_i_ds`. Merged by Taylor Otwell. | ![merged](https://img.shields.io/github/pulls/detail/state/laravel/go-framework/528?style=flat-square&label=) |
-| <img src="https://github.com/bagisto.png" width="16" alt=""> **[bagisto/bagisto](https://github.com/bagisto/bagisto)** | Four fixes so the Laravel e-commerce platform accepts real international customer data: street addresses in every script ([#11642](https://github.com/bagisto/bagisto/pull/11642)), the new alphanumeric Brazilian CNPJ ([#11640](https://github.com/bagisto/bagisto/pull/11640)), Japanese invoice numbers with the `T` prefix ([#11639](https://github.com/bagisto/bagisto/pull/11639)) and Chinese social credit codes with letters ([#11638](https://github.com/bagisto/bagisto/pull/11638)). | ![merged](https://img.shields.io/badge/4_merged-8957e5?style=flat-square) |
+| <img src="https://github.com/bagisto.png" width="16" alt=""> **[bagisto/bagisto](https://github.com/bagisto/bagisto)** | Five fixes so the Laravel e-commerce platform accepts real international customer data: street addresses in every script ([#11642](https://github.com/bagisto/bagisto/pull/11642)), the new alphanumeric Brazilian CNPJ ([#11640](https://github.com/bagisto/bagisto/pull/11640)), Japanese invoice numbers with the `T` prefix ([#11639](https://github.com/bagisto/bagisto/pull/11639)), Chinese social credit codes with letters ([#11638](https://github.com/bagisto/bagisto/pull/11638)) and Montenegrin, Malaysian and Turkish tax numbers ([#11650](https://github.com/bagisto/bagisto/pull/11650)). | ![merged](https://img.shields.io/badge/5_merged-8957e5?style=flat-square) |
 | <img src="https://github.com/predis.png" width="16" alt=""> **[predis/predis](https://github.com/predis/predis)** | [#1790](https://github.com/predis/predis/pull/1790) Parse RESP3 big numbers without needing the `bcmath` extension. | ![merged](https://img.shields.io/github/pulls/detail/state/predis/predis/1790?style=flat-square&label=) |
 | <img src="https://github.com/amqp-node.png" width="16" alt=""> **[amqp-node/amqplib](https://github.com/amqp-node/amqplib)** | [#880](https://github.com/amqp-node/amqplib/pull/880) Decode AMQP field values tagged `L` as signed 64-bit integers. | ![merged](https://img.shields.io/github/pulls/detail/state/amqp-node/amqplib/880?style=flat-square&label=) |
 | <img src="https://github.com/tesseract-ocr.png" width="16" alt=""> **[tesseract-ocr/tessdata_contrib](https://github.com/tesseract-ocr/tessdata_contrib)** | [#12](https://github.com/tesseract-ocr/tessdata_contrib/pull/12) **urd_naw**, an Urdu OCR model trained on 12,748 image-text pairs with about 73% character-level accuracy, beating Tesseract's default Urdu model. | ![merged](https://img.shields.io/github/pulls/detail/state/tesseract-ocr/tessdata_contrib/12?style=flat-square&label=) |
 | <img src="https://github.com/4ndersonLin.png" width="16" alt=""> **[awesome-cloud-security](https://github.com/4ndersonLin/awesome-cloud-security)** | [#19](https://github.com/4ndersonLin/awesome-cloud-security/pull/19) Added free and paid courses, bootcamps, trainings and certifications. | ![merged](https://img.shields.io/github/pulls/detail/state/4ndersonLin/awesome-cloud-security/19?style=flat-square&label=) |
+| <img src="https://github.com/dimaslanjaka.png" width="16" alt=""> **[git-command-helper](https://github.com/dimaslanjaka/git-command-helper)** | [#205](https://github.com/dimaslanjaka/git-command-helper/pull/205) Fixed an argument injection in `git clone`: a remote URL starting with `-` was read as a git option and could run commands. | ![merged](https://img.shields.io/github/pulls/detail/state/dimaslanjaka/git-command-helper/205?style=flat-square&label=) |
 | <img src="https://github.com/chenjj.png" width="16" alt=""> **[CORScanner](https://github.com/chenjj/CORScanner)** | [#4](https://github.com/chenjj/CORScanner/pull/4) Fixed terminal output colors on Windows. | ![merged](https://img.shields.io/github/pulls/detail/state/chenjj/CORScanner/4?style=flat-square&label=) |
 
 ## 🧠 How I build private AI
@@ -92,6 +94,13 @@ flowchart TB
     </td>
   </tr>
 </table>
+
+## ✍️ Writing
+
+- [What a production-grade RAG pipeline looks like, from upload to search](https://medium.com/@razapoonja/what-a-production-grade-rag-pipeline-looks-like-from-upload-to-search-317536e99939): designing RAG for about a million files a day, from storage, queues and malware scanning to parsing, embeddings, permissions and monitoring.
+- [Big O notation, explained so simply you'll never forget it](https://medium.com/@razapoonja/big-o-notation-explained-so-simply-youll-never-forget-it-13b0725a1b05): how to judge the way code slows down as its input grows.
+
+More on [Medium](https://medium.com/@razapoonja).
 
 ## 🎤 On stage
 
