@@ -10,6 +10,7 @@
   <a href="mailto:razapoonja@gmail.com"><img src="https://img.shields.io/badge/Email-razapoonja%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.upwork.com/freelancers/~01b1107cacd6365655"><img src="https://img.shields.io/badge/Upwork-Hire_me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
   <a href="https://stackoverflow.com/users/5603861/raza-ali-poonja"><img src="https://img.shields.io/badge/Stack_Overflow-1.1k_rep-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"></a>
+  <a href="https://app.lfx.dev/u/razapoonja"><img src="https://img.shields.io/badge/Linux_Foundation-LFX_profile-003366?style=for-the-badge&logo=linuxfoundation&logoColor=white" alt="Linux Foundation LFX profile"></a>
 </p>
 
 <p align="center">
@@ -30,7 +31,7 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 
 ## 🌍 Open-source contributions
 
-**16 merged pull requests across 12 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries.
+**16 merged pull requests across 12 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries. Listed as a contributor to 11 Linux Foundation projects, including Prometheus, Kubernetes and PyTorch, on my [LFX profile](https://app.lfx.dev/u/razapoonja).
 
 | Project | Contribution | Status |
 | :-- | :-- | :-: |
@@ -178,8 +179,8 @@ More on [Medium](https://medium.com/@razapoonja).
 
 ## 🏅 Certifications
 
-![CKAD](https://img.shields.io/badge/CKAD-Certified_Kubernetes_Application_Developer-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![PCA](https://img.shields.io/badge/PCA-Prometheus_Certified_Associate-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+[![CKAD](https://img.shields.io/badge/CKAD-Certified_Kubernetes_Application_Developer-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.credly.com/badges/157dec09-8eb7-4244-ba96-e80dd7481a7b)
+[![PCA](https://img.shields.io/badge/PCA-Prometheus_Certified_Associate-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)](https://www.credly.com/badges/20a228c9-334f-415b-ad59-39cc56de20d8)
 ![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![DevOps on AWS](https://img.shields.io/badge/AWS-DevOps_on_AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 
