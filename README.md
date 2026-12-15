@@ -24,18 +24,19 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 - 🤖 **Before:** end-to-end solutions architect on **FinBlade.ai**, ICS Arabia's on-prem document intelligence platform shown at **Black Hat MEA 2024**
 - 👥 **Led a 12–15 person team** at Al Nafi across frontend, backend, DevOps, networking and SEO
 - 🔐 **Security:** reported 60+ vulnerabilities in production systems and coordinated SOC 2 Type 2 audits
-- 🌱 **Open source:** 14 merged PRs across Laravel, Google OSV-SCALIBR, Bagisto, Predis, Valkey, amqplib and Tesseract
+- 🌱 **Open source:** 15 merged PRs across Laravel, Google OSV-SCALIBR, Shopware, Bagisto, Predis, Valkey, amqplib and Tesseract
 - 💬 **Ask me about** on-prem LLMs, RAG, RabbitMQ pipelines, Kubernetes and SOC 2
 - ⚡ **Fun fact:** won the Karachi Youth Competition in 2016 with an autonomous fire-fighting robot
 
 ## 🌍 Open-source contributions
 
-**14 merged pull requests across 10 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries.
+**15 merged pull requests across 11 projects**, from the Laravel framework to the Redis and RabbitMQ client libraries.
 
 | Project | Contribution | Status |
 | :-- | :-- | :-: |
 | <img src="https://github.com/laravel.png" width="16" alt=""> **[laravel/go-framework](https://github.com/laravel/go-framework)** | [#528](https://github.com/laravel/go-framework/pull/528) Keep plural acronyms together in `str`, so `APIs` and `TagIDs` no longer become `ap_is` and `tag_i_ds`. Merged by Taylor Otwell. | ![merged](https://img.shields.io/github/pulls/detail/state/laravel/go-framework/528?style=flat-square&label=) |
 | <img src="https://github.com/google.png" width="16" alt=""> **[google/osv-scalibr](https://github.com/google/osv-scalibr)** | [#2740](https://github.com/google/osv-scalibr/pull/2740) Follow `--requirement` includes in pip requirements files. Only `-r` was followed, so packages in files included with the long form were never scanned. | ![merged](https://img.shields.io/github/pulls/detail/state/google/osv-scalibr/2740?style=flat-square&label=) |
+| <img src="https://github.com/shopware.png" width="16" alt=""> **[shopware/shopware](https://github.com/shopware/shopware)** | [#24123](https://github.com/shopware/shopware/pull/24123) Accept current Vietnamese and Cambodian postal codes. Vietnam moved to 5 digits in 2018 and Cambodia now uses 6, but the default patterns still expected the old lengths, so every current postal code in both countries was rejected. | ![merged](https://img.shields.io/github/pulls/detail/state/shopware/shopware/24123?style=flat-square&label=) |
 | <img src="https://github.com/bagisto.png" width="16" alt=""> **[bagisto/bagisto](https://github.com/bagisto/bagisto)** | Five fixes so the Laravel e-commerce platform accepts real international customer data: street addresses in every script ([#11642](https://github.com/bagisto/bagisto/pull/11642)), the new alphanumeric Brazilian CNPJ ([#11640](https://github.com/bagisto/bagisto/pull/11640)), Japanese invoice numbers with the `T` prefix ([#11639](https://github.com/bagisto/bagisto/pull/11639)), Chinese social credit codes with letters ([#11638](https://github.com/bagisto/bagisto/pull/11638)) and Montenegrin, Malaysian and Turkish tax numbers ([#11650](https://github.com/bagisto/bagisto/pull/11650)). | ![merged](https://img.shields.io/badge/5_merged-8957e5?style=flat-square) |
 | <img src="https://github.com/predis.png" width="16" alt=""> **[predis/predis](https://github.com/predis/predis)** | [#1790](https://github.com/predis/predis/pull/1790) Parse RESP3 big numbers without needing the `bcmath` extension. | ![merged](https://img.shields.io/github/pulls/detail/state/predis/predis/1790?style=flat-square&label=) |
 | <img src="https://github.com/valkey-io.png" width="16" alt=""> **[valkey-io/valkey-go](https://github.com/valkey-io/valkey-go)** | [#250](https://github.com/valkey-io/valkey-go/pull/250) Keep integer map keys in `ToAny`, `AsStrMap` and `AsIntMap`. They were turned into `""` or skipped, so replies like `LATENCY HISTOGRAM` lost their buckets without an error. | ![merged](https://img.shields.io/github/pulls/detail/state/valkey-io/valkey-go/250?style=flat-square&label=) |
