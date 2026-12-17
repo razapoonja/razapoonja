@@ -31,7 +31,7 @@ I'm an AI solutions architect with 10+ years in backend engineering, cloud and s
 
 ## 🌍 Open-source contributions
 
-**19 merged pull requests across 14 projects**, plus a commit in Redis's own Go client, from the Laravel framework to the Redis and RabbitMQ client libraries. Listed as a contributor to 11 Linux Foundation projects, including Prometheus, Kubernetes and PyTorch, on my [LFX profile](https://app.lfx.dev/u/razapoonja).
+**19 merged pull requests across 14 projects**, plus a commit in Redis's own Go client. They range from the Laravel framework to the Redis and RabbitMQ client libraries. Listed as a contributor to 11 Linux Foundation projects, including Prometheus, Kubernetes and PyTorch, on my [LFX profile](https://app.lfx.dev/u/razapoonja).
 
 | Project | Contribution | Status |
 | :-- | :-- | :-: |
